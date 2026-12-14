@@ -50,6 +50,7 @@ function Login() {
     }
 
     toast.success("login successful");
+    
     setuserInfo(initialInfo)
   }
   };
